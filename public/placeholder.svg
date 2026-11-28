@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 320 320">
+  <style>.artwork{display:none}.artwork:target,svg:not(:has(:target)) #storefront{display:inline}</style>
+  <g id="storefront" class="artwork">
+    <defs>
+      <radialGradient id="base-storefront" cx="48%" cy="32%" r="76%"><stop stop-color="#66513d"/><stop offset="1" stop-color="#241d16"/></radialGradient>
+      <pattern id="grid-storefront" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#efcd91" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-storefront)"/><path d="M0 0h320v320H0z" fill="url(#grid-storefront)"/>
+    <g fill="none" stroke="#efcd91" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#efcd91" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M60 231V89h200v142M48 231h224M60 122h200m-170 109v-91h140v91m-43-90v90m-55-90v90m-43-41h140"/><path d="M76 101h168v10H76zM90 159l42 31m0-31-42 31m97 0 42-31m-42 0 42 31"/></g>
+  </g>
+<g id="shop-interior" class="artwork">
+    <defs>
+      <radialGradient id="base-shop-interior" cx="48%" cy="32%" r="76%"><stop stop-color="#585854"/><stop offset="1" stop-color="#242423"/></radialGradient>
+      <pattern id="grid-shop-interior" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#ddd8c7" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-shop-interior)"/><path d="M0 0h320v320H0z" fill="url(#grid-shop-interior)"/>
+    <g fill="none" stroke="#ddd8c7" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#ddd8c7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M60 241V72h200v169M60 100h200M84 225V130h153v95m-153-28h153M106 142l13-10 13 10m-26 2h26l5 35h-36zm42-2 13-10 13 10m-26 2h26l5 35h-36zm42-2 13-10 13 10m-26 2h26l5 35h-36z"/></g>
+  </g>
+<g id="graphic-t-shirt" class="artwork">
+    <defs>
+      <radialGradient id="base-graphic-t-shirt" cx="48%" cy="32%" r="76%"><stop stop-color="#455447"/><stop offset="1" stop-color="#1b241d"/></radialGradient>
+      <pattern id="grid-graphic-t-shirt" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#c8d0a6" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-graphic-t-shirt)"/><path d="M0 0h320v320H0z" fill="url(#grid-graphic-t-shirt)"/>
+    <g fill="none" stroke="#c8d0a6" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#c8d0a6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m96 74 38-17q26 23 52 0l38 17 48 37-28 45-29-16-5 108H110l-5-108-29 16-28-45z"/><path d="M132 62q28 38 56 0M103 91l-16 47m130-47 16 47M117 233h86"/><path d="m160 114 13 22 25 6-17 18 3 24-24-10-24 10 3-24-17-18 25-6z"/><circle cx="160" cy="151" r="42"/></g>
+  </g>
+<g id="polo-shirt" class="artwork">
+    <defs>
+      <radialGradient id="base-polo-shirt" cx="48%" cy="32%" r="76%"><stop stop-color="#66513d"/><stop offset="1" stop-color="#241d16"/></radialGradient>
+      <pattern id="grid-polo-shirt" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#efcd91" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-polo-shirt)"/><path d="M0 0h320v320H0z" fill="url(#grid-polo-shirt)"/>
+    <g fill="none" stroke="#efcd91" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#efcd91" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m95 76 39-19h52l39 19 43 39-26 45-28-18-4 106H110l-4-106-28 18-26-45z"/><path d="m135 57 25 23-13 25-24-31m62-17-25 23 13 25 24-31m-37 9v56m-44 94h88"/><circle cx="165" cy="107" r="2"/><circle cx="165" cy="121" r="2"/></g>
+  </g>
+<g id="printed-shirt" class="artwork">
+    <defs>
+      <radialGradient id="base-printed-shirt" cx="48%" cy="32%" r="76%"><stop stop-color="#66504b"/><stop offset="1" stop-color="#291f1e"/></radialGradient>
+      <pattern id="grid-printed-shirt" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#e6bbab" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-printed-shirt)"/><path d="M0 0h320v320H0z" fill="url(#grid-printed-shirt)"/>
+    <g fill="none" stroke="#e6bbab" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#e6bbab" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m101 74 35-21h48l35 21 27 32 23 112-37 10-24-88 3 101q-51 17-102 0l3-101-24 88-37-10 23-112z"/><path d="m136 53 24 23-14 30-22-34m60-19-24 23 14 30 22-34m-36 4v170m-40-108 24 18m38 16 19 15m-76 14 20 18m40-109 14 11m-20 93 18 13"/></g>
+  </g>
+<g id="joggers" class="artwork">
+    <defs>
+      <radialGradient id="base-joggers" cx="48%" cy="32%" r="76%"><stop stop-color="#46515d"/><stop offset="1" stop-color="#1c252f"/></radialGradient>
+      <pattern id="grid-joggers" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#c2cbd5" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-joggers)"/><path d="M0 0h320v320H0z" fill="url(#grid-joggers)"/>
+    <g fill="none" stroke="#c2cbd5" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#c2cbd5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M109 57h102l13 58 25 138-49 6-40-123-40 123-49-6 25-138z"/><path d="M106 73h108m-79 5-14 36-27 10m91-46 14 36 27 10m-66-46v58m-75 102 38 5m74 0 38-5"/></g>
+  </g>
+<g id="caps" class="artwork">
+    <defs>
+      <radialGradient id="base-caps" cx="48%" cy="32%" r="76%"><stop stop-color="#585854"/><stop offset="1" stop-color="#242423"/></radialGradient>
+      <pattern id="grid-caps" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#ddd8c7" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-caps)"/><path d="M0 0h320v320H0z" fill="url(#grid-caps)"/>
+    <g fill="none" stroke="#ddd8c7" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#ddd8c7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M51 165q0-77 78-86 74-8 112 71l-71 46q-78 2-119-31Z"/><path d="M170 196q51-53 91-40 30 10 16 25-20 19-105 27-43 4-59-12m16-117q-29 33-18 113m42-111q34 40 31 101"/></g>
+  </g>
+<g id="watches" class="artwork">
+    <defs>
+      <radialGradient id="base-watches" cx="48%" cy="32%" r="76%"><stop stop-color="#66513d"/><stop offset="1" stop-color="#241d16"/></radialGradient>
+      <pattern id="grid-watches" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#efcd91" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-watches)"/><path d="M0 0h320v320H0z" fill="url(#grid-watches)"/>
+    <g fill="none" stroke="#efcd91" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#efcd91" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m131 47 4 66m54-66-4 66m-54 117 4-65m54 65-4-65M131 47h58m-58 183h58m-25-178v35m0 106v32"/><circle cx="160" cy="139" r="52"/><circle cx="160" cy="139" r="43"/><path d="M160 107v8m0 48v8m-32-32h8m48 0h8m-32-23v23l16 8m37-15h9v14h-9"/></g>
+  </g>
+<g id="shoes" class="artwork">
+    <defs>
+      <radialGradient id="base-shoes" cx="48%" cy="32%" r="76%"><stop stop-color="#46515d"/><stop offset="1" stop-color="#1c252f"/></radialGradient>
+      <pattern id="grid-shoes" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#c2cbd5" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-shoes)"/><path d="M0 0h320v320H0z" fill="url(#grid-shoes)"/>
+    <g fill="none" stroke="#c2cbd5" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#c2cbd5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M48 181q20-13 44-29l25-44 24 4 20 25 59 22 39 9q17 8 17 25v16H44v-15q0-9 4-13z"/><path d="M46 194h225m-179-42 47 18 43-9m-67-37 24 11m-32 3 27 14m28-16 18 17"/></g>
+  </g>
+<g id="bags" class="artwork">
+    <defs>
+      <radialGradient id="base-bags" cx="48%" cy="32%" r="76%"><stop stop-color="#66504b"/><stop offset="1" stop-color="#291f1e"/></radialGradient>
+      <pattern id="grid-bags" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#e6bbab" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-bags)"/><path d="M0 0h320v320H0z" fill="url(#grid-bags)"/>
+    <g fill="none" stroke="#e6bbab" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#e6bbab" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M103 108h114l21 27-8 106H90l-8-106zm21 1V92q0-39 36-39t36 39v17m-114 28h156m-120 18h84v55h-84zm12 18h60"/></g>
+  </g>
+<g id="innerwear" class="artwork">
+    <defs>
+      <radialGradient id="base-innerwear" cx="48%" cy="32%" r="76%"><stop stop-color="#455447"/><stop offset="1" stop-color="#1b241d"/></radialGradient>
+      <pattern id="grid-innerwear" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#c8d0a6" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-innerwear)"/><path d="M0 0h320v320H0z" fill="url(#grid-innerwear)"/>
+    <g fill="none" stroke="#c8d0a6" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#c8d0a6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M84 81h152l11 103-53 36-34-51-34 51-53-36z"/><path d="M83 96h154m-77 0v73M75 165l51 34m119-34-51 34"/></g>
+  </g>
+<g id="beige-polo" class="artwork">
+    <defs>
+      <radialGradient id="base-beige-polo" cx="48%" cy="32%" r="76%"><stop stop-color="#66513d"/><stop offset="1" stop-color="#241d16"/></radialGradient>
+      <pattern id="grid-beige-polo" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#efcd91" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-beige-polo)"/><path d="M0 0h320v320H0z" fill="url(#grid-beige-polo)"/>
+    <g fill="none" stroke="#efcd91" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#efcd91" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m95 76 39-19h52l39 19 43 39-26 45-28-18-4 106H110l-4-106-28 18-26-45z"/><path d="m135 57 25 23-13 25-24-31m62-17-25 23 13 25 24-31m-37 9v56m-44 94h88"/><circle cx="165" cy="107" r="2"/><circle cx="165" cy="121" r="2"/></g>
+  </g>
+<g id="grey-polo" class="artwork">
+    <defs>
+      <radialGradient id="base-grey-polo" cx="48%" cy="32%" r="76%"><stop stop-color="#585854"/><stop offset="1" stop-color="#242423"/></radialGradient>
+      <pattern id="grid-grey-polo" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#ddd8c7" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-grey-polo)"/><path d="M0 0h320v320H0z" fill="url(#grid-grey-polo)"/>
+    <g fill="none" stroke="#ddd8c7" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#ddd8c7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m95 76 39-19h52l39 19 43 39-26 45-28-18-4 106H110l-4-106-28 18-26-45z"/><path d="m135 57 25 23-13 25-24-31m62-17-25 23 13 25 24-31m-37 9v56m-44 94h88"/><circle cx="165" cy="107" r="2"/><circle cx="165" cy="121" r="2"/></g>
+  </g>
+<g id="jeans" class="artwork">
+    <defs>
+      <radialGradient id="base-jeans" cx="48%" cy="32%" r="76%"><stop stop-color="#46515d"/><stop offset="1" stop-color="#1c252f"/></radialGradient>
+      <pattern id="grid-jeans" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0v15" stroke="#c2cbd5" stroke-opacity=".12" stroke-width=".5" fill="none"/></pattern>
+    </defs>
+    <path d="M0 0h320v320H0z" fill="url(#base-jeans)"/><path d="M0 0h320v320H0z" fill="url(#grid-jeans)"/>
+    <g fill="none" stroke="#c2cbd5" stroke-opacity=".25" stroke-width=".7">
+      <circle cx="160" cy="155" r="110"/><circle cx="160" cy="155" r="96" stroke-dasharray="2 5"/>
+      <path d="M160 26v22m0 213v23M28 155h25m214 0h25"/>
+    </g>
+    <g opacity=".92" fill="none" stroke="#c2cbd5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M109 57h102l13 58 25 138-49 6-40-123-40 123-49-6 25-138z"/><path d="M106 73h108m-79 5-14 36-27 10m91-46 14 36 27 10m-66-46v58m-75 102 38 5m74 0 38-5"/></g>
+  </g>
+</svg>
