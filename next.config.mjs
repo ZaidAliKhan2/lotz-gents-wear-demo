@@ -1,6 +1,8 @@
+const basePath = "/lotz-gents-wear-demo";
+
 const config = {
-  basePath: "/lotz-gents-wear-demo",
-  output: "export",
+  basePath,
+  env: { NEXT_PUBLIC_BASE_PATH: basePath },
   images: { unoptimized: true, remotePatterns: [{ protocol: "https", hostname: "images.pexels.com" }] },
   poweredByHeader: false,
 };

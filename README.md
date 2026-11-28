@@ -1,6 +1,6 @@
 # LOTZ Gents Wear sample catalog
 
-Run `npm ci` and `npm run dev` with Node.js 20 or later. The production build is a static export. Run `npm run build` and `npm start` to preview the exported site locally at http://127.0.0.1:4173.
+Run `npm ci` and `npm run dev` with Node.js 20 or later. Run `npm run build` and `npm start` to preview the production server at http://localhost:3000 under the base path defined in `next.config.mjs`.
 
 - Edit `lib/site-config.ts` for shop details, the theme, copy and links. Change the single `orderWhatsappNumber` field for test orders.
 - Replace the sample catalog in `data/products.ts`. Each product can declare one or more known colours. If no colour is supplied, the enquiry asks the shop to confirm it.

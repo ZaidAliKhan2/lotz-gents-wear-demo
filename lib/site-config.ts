@@ -1,3 +1,5 @@
+import { assetPath } from "./utils";
+
 /**
  * Reuse this catalog by replacing business details, links, palette, fonts and
  * image entries here. Replace the sample products in data/products.ts.
@@ -12,21 +14,21 @@ export function placeholderId(query: string) {
 
 export function placeholder(query: string, width = 600, height = 650): Artwork {
   return {
-    src: `/placeholder.svg?height=${height}&width=${width}&query=${encodeURIComponent(query)}#${placeholderId(query)}`,
+    src: assetPath(`/placeholder.svg?height=${height}&width=${width}&query=${encodeURIComponent(query)}#${placeholderId(query)}`),
     alt: `Illustrated placeholder for ${query.toLowerCase()}`,
     placeholder: true,
   };
 }
 
 export const lotzImages: Record<"storefront" | "blackTee" | "burgundyShirt" | "blackShirt", Artwork> = {
-  storefront: { src: "/lotz/lotz-storefront.webp", alt: "LOTZ Gentswear yellow sign and storefront", position: "center 42%" },
-  blackTee: { src: "/lotz/black-back-print-tee.webp", alt: "Black oversized T-shirt with a purple and red back print", fit: "contain" },
-  burgundyShirt: { src: "/lotz/burgundy-button-down.webp", alt: "Burgundy long-sleeve button-down shirt", fit: "contain" },
-  blackShirt: { src: "/lotz/black-button-down.webp", alt: "Black long-sleeve button-down shirt", fit: "contain" },
+  storefront: { src: assetPath("/lotz/lotz-storefront.webp"), alt: "LOTZ Gentswear yellow sign and storefront", position: "center 42%" },
+  blackTee: { src: assetPath("/lotz/black-back-print-tee.webp"), alt: "Black oversized T-shirt with a purple and red back print", fit: "contain" },
+  burgundyShirt: { src: assetPath("/lotz/burgundy-button-down.webp"), alt: "Burgundy long-sleeve button-down shirt", fit: "contain" },
+  blackShirt: { src: assetPath("/lotz/black-button-down.webp"), alt: "Black long-sleeve button-down shirt", fit: "contain" },
 };
 
 function studioPhoto(file: string, alt: string): Artwork {
-  return { src: `/lotz/studio/${file}.webp`, alt, fit: "contain", studio: true };
+  return { src: assetPath(`/lotz/studio/${file}.webp`), alt, fit: "contain", studio: true };
 }
 
 function featurePhoto(image: Artwork, position: string): Artwork {
@@ -50,7 +52,7 @@ export const studioImages = {
 };
 
 const zipCollarDetail: Artwork = {
-  src: "/lotz/studio/burgundy-zip-collar-detail.webp",
+  src: assetPath("/lotz/studio/burgundy-zip-collar-detail.webp"),
   alt: "Collar and zip detail of a burgundy polo",
 };
 
@@ -79,10 +81,10 @@ export const siteConfig = {
     reviewCount: 18,
   },
   logo: {
-    lockup: "/lotz/brand/lockup-on-dark.svg",
-    favicon: "/lotz/brand/favicon.ico",
-    openGraph: "/lotz/collection-preview.jpg",
-    origin: "https://lotz-gents-wear-demo.rareelephant16.chatgpt.site",
+    lockup: assetPath("/lotz/brand/lockup-on-dark.svg"),
+    favicon: assetPath("/lotz/brand/favicon.ico"),
+    openGraph: assetPath("/lotz/collection-preview.jpg"),
+    origin: "https://demo.auroveon.com",
   },
   theme: {
     colors: {
@@ -110,8 +112,8 @@ export const siteConfig = {
     { id: "polos", name: "Polos", image: zipCollarDetail },
     { id: "shirts", name: "Shirts", image: lotzImages.burgundyShirt },
     { id: "bottoms", name: "Jeans and Joggers", image: featurePhoto(studioImages.stoneTrousers, "center 29%") },
-    { id: "caps", name: "Caps", image: categoryIllustration("/lotz/cap-category.webp", "Illustration of an olive baseball cap") },
-    { id: "shoes", name: "Shoes", image: categoryIllustration("/lotz/shoes-category.webp", "Illustration of off-white court sneakers") },
+    { id: "caps", name: "Caps", image: categoryIllustration(assetPath("/lotz/cap-category.webp"), "Illustration of an olive baseball cap") },
+    { id: "shoes", name: "Shoes", image: categoryIllustration(assetPath("/lotz/shoes-category.webp"), "Illustration of off-white court sneakers") },
   ],
   sections: {
     collections: { id: "collections", label: "Collections", eyebrow: "THE COLLECTIONS", title: "Find your fit." },

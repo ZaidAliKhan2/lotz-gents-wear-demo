@@ -7,6 +7,7 @@ import { useEffect, useRef, useState, type CSSProperties, type FormEvent, type P
 import { products, type Product } from "@/data/products";
 import { buildEnquiryMessage, getWhatsAppLink, type BagItem, type Customer } from "@/lib/enquiry";
 import { siteConfig, type Artwork } from "@/lib/site-config";
+import { assetPath } from "@/lib/utils";
 import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "./ui/dialog";
 
 const { business, hero, sections, ui, categories, sizes } = siteConfig;
@@ -20,7 +21,7 @@ function WhatsApp({ children, className = "button button-green", message }: { ch
 
 function Art({ image, className = "", priority = false, imageSizes = "(max-width: 700px) 50vw, 33vw", decorative = false }: { image: Artwork; className?: string; priority?: boolean; imageSizes?: string; decorative?: boolean }) {
   return <div className={`art ${className}${image.studio ? " art-studio" : ""}`}>
-    <Image src={image.src} alt={decorative ? "" : image.alt} fill sizes={imageSizes} style={{ objectFit: image.fit, objectPosition: image.position }} priority={priority} unoptimized={image.placeholder} />
+    <Image src={assetPath(image.src)} alt={decorative ? "" : image.alt} fill sizes={imageSizes} style={{ objectFit: image.fit, objectPosition: image.position }} priority={priority} unoptimized={image.placeholder} />
   </div>;
 }
 
@@ -30,7 +31,7 @@ function Reveal({ children, className }: { children: ReactNode; className?: stri
 }
 
 function Wordmark() {
-  return <a className="wordmark" href="#home" aria-label={`${business.name} — ${ui.home}`}><Image src={siteConfig.logo.lockup} alt="" width={90} height={20} /></a>;
+  return <a className="wordmark" href="#home" aria-label={`${business.name} — ${ui.home}`}><Image src={assetPath(siteConfig.logo.lockup)} alt="" width={90} height={20} /></a>;
 }
 
 function SectionTitle({ eyebrow, title, children }: { eyebrow: string; title: string; children?: ReactNode }) {

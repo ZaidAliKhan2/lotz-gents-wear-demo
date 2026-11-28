@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "build": "next build",
-    "start": "node scripts/serve-export.mjs",
+    "start": "next start",
     "lint": "eslint .",
     "test": "node --import tsx --test tests/enquiry.test.ts",
     "test:e2e": "playwright test",

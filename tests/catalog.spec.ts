@@ -1,6 +1,46 @@
 import { expect, test } from "@playwright/test";
 import { products } from "../data/products";
 import { siteConfig } from "../lib/site-config";
+import { assetPath } from "../lib/utils";
+
+test("production assets load under the configured base path", async ({ page, request, baseURL }, info) => {
+  const broken: string[] = [];
+  const origin = new URL(baseURL!).origin;
+  page.on("response", response => {
+    if (response.url().startsWith(origin) && response.status() >= 400) {
+      broken.push(`${response.status()} ${response.url()}`);
+    }
+  });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  const response = await page.goto(assetPath("/"));
+  expect(response?.status()).toBe(200);
+  expect(new URL(page.url()).pathname).toBe(assetPath("/").replace(/\/$/, ""));
+  await page.evaluate(() => document.fonts.ready);
+
+  for (const photo of await page.locator("img").all()) {
+    await photo.scrollIntoViewIfNeeded();
+    await photo.evaluate(image => (image as HTMLImageElement).decode());
+  }
+  expect(broken).toEqual([]);
+
+  const bundle = await page.locator(`script[src^="${assetPath("/_next/static/")}"]`).first().getAttribute("src");
+  const assets = [
+    bundle!,
+    siteConfig.hero.background.src,
+    siteConfig.logo.favicon,
+    siteConfig.logo.lockup,
+    siteConfig.logo.openGraph,
+    assetPath("/placeholder.svg"),
+    assetPath("/robots.txt"),
+  ];
+  for (const path of assets) {
+    const asset = await request.get(new URL(path, origin).href);
+    expect(asset.status(), path).toBe(200);
+  }
+
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: `test-results/base-path-${info.project.name}.png`, fullPage: true });
+});
 
 test("catalog, variant, mobile layout and enquiry flow", async ({ page }, info) => {
   const name = info.project.name;
@@ -15,7 +55,7 @@ test("catalog, variant, mobile layout and enquiry flow", async ({ page }, info) 
       return null;
     };
   });
-  await page.goto("/");
+  await page.goto("./");
   await page.evaluate(() => document.fonts.ready);
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Dress sharp.");
   await expect(page.getByRole("button", { name: "Skip intro" })).toHaveCount(0);
@@ -37,7 +77,7 @@ test("catalog, variant, mobile layout and enquiry flow", async ({ page }, info) 
     await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "Shop", exact: true }).click();
   }
   await expect(page.locator(".product-card")).toHaveCount(products.length);
-  const studioPhotos = page.locator(".product-card img[src^='/lotz/studio/']");
+  const studioPhotos = page.locator(`.product-card img[src^="${assetPath("/lotz/studio/")}"]`);
   await expect(studioPhotos).toHaveCount(9);
   const sources = await studioPhotos.evaluateAll(images => images.map(image => image.getAttribute("src")));
   expect(new Set(sources).size).toBe(9);
@@ -103,7 +143,7 @@ test("catalog, variant, mobile layout and enquiry flow", async ({ page }, info) 
   await expect(page.locator(".product-card")).toHaveCount(4);
   await filters.getByRole("button", { name: "Caps", exact: true }).click();
   const categoryPreview = page.locator(".empty-products");
-  await expect(categoryPreview.locator("img")).toHaveAttribute("src", "/lotz/cap-category.webp");
+  await expect(categoryPreview.locator("img")).toHaveAttribute("src", assetPath("/lotz/cap-category.webp"));
   await expect(categoryPreview.getByText("Style illustration")).toBeVisible();
   await expect(categoryPreview.getByRole("link", { name: "WhatsApp" })).toHaveAttribute("href", /caps/);
   expect(errors).toEqual([]);
@@ -111,7 +151,7 @@ test("catalog, variant, mobile layout and enquiry flow", async ({ page }, info) 
 
 test("intro can be skipped with motion enabled", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  await page.goto("/");
+  await page.goto("./");
   await expect(page.locator(".intro-word")).toHaveText(siteConfig.business.tagline.split("\n")[0]);
   await page.getByRole("button", { name: "Skip intro" }).click();
   await expect(page.getByRole("button", { name: "Skip intro" })).toBeHidden();
